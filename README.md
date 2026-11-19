@@ -51,11 +51,11 @@ Assertion suites in one `plune.yaml` — run locally with the CLI, gate every pu
 QA automation, AI agents, and security-minded delivery on [artstroy.net](https://artstroy.net).
 
 <!-- BLOG-POST-LIST:START -->
+- [Building a Context Router: OKF First, RAG Second, APIs Last](https://artstroy.net/articles/okf_rag_context_router/) — Nov 19, 2026
 - [OKF Constraint Files: Operating Boundaries Before Tool Use](https://artstroy.net/articles/okf_agent_constraint_files/) — Nov 15, 2026
 - [OKF, AGENTS.md, MCP, and RAG: Four Layers, One Agent](https://artstroy.net/articles/okf_agents_md_mcp_context_stack/) — Nov 11, 2026
 - [An OKF Bundle for QA: Regression Scope, Test Contracts, and Release Gates](https://artstroy.net/articles/okf_qa_knowledge_bundle/) — Nov 7, 2026
 - [Reviewing Work Whose Process You Never Saw](https://artstroy.net/articles/reviewing_work_you_did_not_watch/) — Nov 7, 2026
-- [Playwright 1.65: What's New, Breaking Changes & Migration Guide](https://artstroy.net/articles/playwright_1_65_0_whats_new_automation_qa/) — Nov 6, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
