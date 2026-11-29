@@ -51,11 +51,11 @@ Assertion suites in one `plune.yaml` — run locally with the CLI, gate every pu
 QA automation, AI agents, and security-minded delivery on [artstroy.net](https://artstroy.net).
 
 <!-- BLOG-POST-LIST:START -->
+- [A Lead Agent That Writes Code: Copy the Checks, Doubt the Plans](https://artstroy.net/articles/dynamic_workflow_plan_checks/) — Nov 29, 2026
 - [Test When an Agent Should Not Act, Then Prove That Test Can Fail](https://artstroy.net/articles/agent_negative_space_tests/) — Nov 26, 2026
 - [I Ran an OKF vs RAG Pilot: Metrics That Actually Mattered](https://artstroy.net/articles/okf_rag_eval_pilot/) — Nov 23, 2026
 - [Building a Context Router: OKF First, RAG Second, APIs Last](https://artstroy.net/articles/okf_rag_context_router/) — Nov 19, 2026
 - [OKF Constraint Files: Operating Boundaries Before Tool Use](https://artstroy.net/articles/okf_agent_constraint_files/) — Nov 15, 2026
-- [OKF, AGENTS.md, MCP, and RAG: Four Layers, One Agent](https://artstroy.net/articles/okf_agents_md_mcp_context_stack/) — Nov 11, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
