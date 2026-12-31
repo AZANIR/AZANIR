@@ -51,11 +51,11 @@ Assertion suites in one `plune.yaml` — run locally with the CLI, gate every pu
 QA automation, AI agents, and security-minded delivery on [artstroy.net](https://artstroy.net).
 
 <!-- BLOG-POST-LIST:START -->
+- [Our Fake Mail Server Was Too Polite to Find the Bug](https://artstroy.net/articles/the_fake_mail_server_was_too_polite/) — Dec 31, 2026
 - [We Moved the Interface From React to Rust. It Did Not Get Faster](https://artstroy.net/articles/rust_interface_was_not_faster/) — Dec 28, 2026
 - [I Am Building an Open Email Client With AI, in Public](https://artstroy.net/articles/nuvora_open_email_client_with_ai/) — Dec 25, 2026
 - [Playwright 1.66: What's New, Breaking Changes & Migration Guide](https://artstroy.net/articles/playwright_1_66_0_whats_new_automation_qa/) — Dec 13, 2026
 - [A Lead Agent That Writes Code: Copy the Checks, Doubt the Plans](https://artstroy.net/articles/dynamic_workflow_plan_checks/) — Nov 29, 2026
-- [Test When an Agent Should Not Act, Then Prove That Test Can Fail](https://artstroy.net/articles/agent_negative_space_tests/) — Nov 26, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
